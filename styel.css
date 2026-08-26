@@ -1,0 +1,35 @@
+body{
+    background-color: gray;;
+
+}
+
+  section{background-color: black;
+
+}
+
+hr{
+  background-color: black;
+     height: 3px;
+}
+
+h1{
+  background-color: black;
+  color: azure;
+}
+
+p{
+  color: azure;
+  background-color: black;
+}
+
+h2{
+  background-color: black;
+  color: azure;
+}
+
+img{
+  background-color: slategrey;
+  height: 500px;
+  width: 500px;
+}
+
